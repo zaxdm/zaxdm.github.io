@@ -58,6 +58,10 @@ section { padding-block: 60px; border-top: 1px solid var(--line); }
 .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; max-width: 100%; }
 .card > a { display: block; border-bottom: 1px solid var(--line); }
 .card > a:hover img { opacity: 0.9; }
+.portada { aspect-ratio: 16 / 9; display: grid; align-content: center; gap: 12px; padding: 22px; background: var(--bg); }
+.portada strong { font: 700 clamp(1.25rem, 3vw, 2rem)/1.1 var(--display); color: var(--ink); letter-spacing: -0.02em; }
+.portada span { font: 500 0.78rem var(--mono); color: var(--accent); }
+.card > a:hover .portada strong { color: var(--accent); }
 .card .cuerpo { padding: 20px 22px 22px; display: grid; gap: 10px; align-content: start; flex: 1; }
 .card .tipo { font: 500 0.74rem var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--warm); }
 .card p { color: var(--muted); font-size: 0.97rem; }
@@ -139,6 +143,30 @@ footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--mu
     </div>
     <div class="proyectos">
       <article class="card">
+        <a href="https://reel-a-texto.stebandioses.workers.dev/" target="_blank" rel="noopener" aria-label="Probar gratis Reel a texto">
+          <div class="portada" aria-hidden="true"><span>Instagram → texto</span><strong>Reel a texto</strong><span>ES · PT · EN</span></div>
+        </a>
+        <div class="cuerpo">
+          <span class="tipo">Herramienta propia · Gratis</span>
+          <h3>Reel a texto</h3>
+          <p>Pasa un reel público de Instagram a texto y muestra su gancho, en español, portugués e inglés. Gratis, con un límite de 3 usos al día por IP y 100 al día en total.</p>
+          <div class="tags"><span>Cloudflare Workers</span><span>Apify</span><span>Turnstile</span></div>
+          <div class="links"><a href="https://reel-a-texto.stebandioses.workers.dev/" target="_blank" rel="noopener">Probar gratis →</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <a href="https://apify.com/zait_dioses/instagram-reels-transcript-scraper" target="_blank" rel="noopener" aria-label="Ver Instagram Reels Transcript en Apify">
+          <div class="portada" aria-hidden="true"><span>Apify Actor</span><strong>Instagram Reels Transcript</strong><span>Transcripción · Gancho</span></div>
+        </a>
+        <div class="cuerpo">
+          <span class="tipo">Producto publicado · Apify Store</span>
+          <h3>Instagram Reels Transcript</h3>
+          <p>Actor de Apify que extrae la transcripción y el gancho (los primeros ~3 segundos) de un reel de Instagram, con resumen con IA opcional. Desde 0,006 USD por reel transcrito.</p>
+          <div class="tags"><span>Apify</span><span>Transcripción</span><span>IA</span></div>
+          <div class="links"><a href="https://apify.com/zait_dioses/instagram-reels-transcript-scraper" target="_blank" rel="noopener">Ver en Apify →</a><a href="https://github.com/zaxdm/instagram-reels-transcript-python" target="_blank" rel="noopener">Ejemplo en Python y n8n →</a></div>
+        </div>
+      </article>
+      <article class="card">
         <img src="img/kwai.jpg" alt="Portada del extractor de Kwai" loading="lazy">
         <div class="cuerpo">
           <span class="tipo">Producto publicado · Apify Store</span>
@@ -155,7 +183,7 @@ footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--mu
           <h3>Kit MCP Latam</h3>
           <p>Servidor MCP de pago para vender herramientas de IA como conector de Claude. Cobro con Mercado Pago o códigos de canje, un enlace por cliente con vencimiento y cuota diaria, y detección de uso compartido.</p>
           <div class="tags"><span>TypeScript</span><span>MCP SDK</span><span>Cloudflare Workers</span><span>Mercado Pago</span></div>
-          <div class="links"><a href="https://kit-mcp-latam.stebandioses.workers.dev" target="_blank" rel="noopener">Ver el producto →</a></div>
+          <div class="links"><a href="https://kit-mcp-latam.stebandioses.workers.dev" target="_blank" rel="noopener">Ver el producto →</a><a href="https://github.com/zaxdm/mcp-de-pago-starter" target="_blank" rel="noopener">Plantilla gratis →</a></div>
         </div>
       </article>
       <article class="card destacado">
@@ -193,6 +221,18 @@ footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--mu
 
     <h3 class="subtitulo">Más proyectos</h3>
     <div class="otros">
+      <article class="mini">
+        <span class="tipo">Producto publicado · Apify Store</span>
+        <h3>TikTok Transcript Scraper</h3>
+        <p>Extrae transcripciones de videos de TikTok.</p>
+        <a href="https://apify.com/zait_dioses/tiktok-transcript-scraper" target="_blank" rel="noopener">Ver en Apify →</a>
+      </article>
+      <article class="mini">
+        <span class="tipo">Producto publicado · Apify Store</span>
+        <h3>Snapchat Spotlight Scraper</h3>
+        <p>Extrae transcripciones de videos de Snapchat Spotlight.</p>
+        <a href="https://apify.com/zait_dioses/snapchat-spotlight-transcript-scraper" target="_blank" rel="noopener">Ver en Apify →</a>
+      </article>
       <article class="mini">
         <span class="tipo">Proyecto propio</span>
         <h3>Claude manos libres</h3>
