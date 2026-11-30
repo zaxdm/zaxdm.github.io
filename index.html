@@ -56,7 +56,7 @@ section { padding-block: 60px; border-top: 1px solid var(--line); }
 .proyectos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; max-width: 100%; }
-.card > a { display: block; border-bottom: 1px solid var(--line); }
+.card > a { display: block; text-decoration: none; border-bottom: 1px solid var(--line); }
 .card > a:hover img { opacity: 0.9; }
 .portada { aspect-ratio: 16 / 9; display: grid; align-content: center; gap: 12px; padding: 22px; background: var(--bg); }
 .portada strong { font: 500 clamp(1.25rem, 3vw, 2rem)/1.1 var(--display); color: var(--ink); letter-spacing: -0.02em; }
@@ -75,10 +75,11 @@ section { padding-block: 60px; border-top: 1px solid var(--line); }
 .destacado img { height: 100%; aspect-ratio: auto; object-fit: contain; }
 .card > a:focus-visible { outline-offset: -3px; }
 .subtitulo { margin: 48px 0 18px; font-size: 1.2rem; }
-.otros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.otros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .mini { display: grid; gap: 8px; align-content: start; padding: 20px 22px 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
 .mini .tipo { font: 500 0.85rem var(--body); color: var(--muted); }
 .mini p { color: var(--muted); font-size: 0.95rem; }
+.mini > a { justify-self: start; font-weight: 600; font-size: 0.95rem; text-decoration: none; }
 
 .tiempo { display: grid; gap: 22px; max-width: 760px; }
 .item { display: grid; grid-template-columns: 170px 1fr; gap: 20px; }
